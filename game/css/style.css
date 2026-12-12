@@ -1,0 +1,26 @@
+/* Emberlight Maze — page shell. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #07081a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #e8e4d8;
+}
+main { text-align: center; padding: 12px; }
+canvas {
+  display: block;
+  width: min(1024px, 96vw);
+  height: auto;
+  border: 2px solid #2a3050;
+  border-radius: 8px;
+  background: #0b0e1a;
+  box-shadow: 0 0 48px rgba(255, 179, 71, 0.12);
+}
+#hint {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: #9aa0bd;
+}
